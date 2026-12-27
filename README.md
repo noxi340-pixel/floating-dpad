@@ -93,3 +93,5 @@ parts are load-bearing and easy to break by accident.
 
 [Shizuku]: https://shizuku.rikka.app/
 [actions]: https://github.com/justin-reid/floating-dpad/actions
+
+Build APK for personal use.
